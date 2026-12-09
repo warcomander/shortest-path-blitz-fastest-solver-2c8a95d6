@@ -110,7 +110,7 @@ def main():
         out_id = out_id[:-3]
     os.makedirs(out_dir, exist_ok=True)
     with open(out_dir + "/" + out_id + ".out", "wb") as f:
-        f.write("\n".join(map(str, ans)).encode())
+        f.write(("\n".join(map(str, ans)) + "\n").encode())
 
 
 main()
