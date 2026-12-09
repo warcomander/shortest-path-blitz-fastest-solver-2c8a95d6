@@ -1,0 +1,9 @@
+competition.json
+requirements.json
+leaderboard.json
+rules.txt
+worker-task-prompt.md
+tests/
+*.in
+*.out
+__pycache__/
